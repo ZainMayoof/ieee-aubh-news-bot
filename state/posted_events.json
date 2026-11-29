@@ -11,16 +11,15 @@
     "https://events.vtools.ieee.org/m/596557",
     "https://events.vtools.ieee.org/m/596774",
     "https://events.vtools.ieee.org/m/597233",
-    "https://events.vtools.ieee.org/m/597257",
-    "https://events.vtools.ieee.org/m/597346",
-    "https://events.vtools.ieee.org/m/597450",
-    "https://events.vtools.ieee.org/m/597544"
-  ],
-  "pending_event_ids": [
     "https://events.vtools.ieee.org/m/597241",
+    "https://events.vtools.ieee.org/m/597257",
     "https://events.vtools.ieee.org/m/597265",
     "https://events.vtools.ieee.org/m/597294",
+    "https://events.vtools.ieee.org/m/597346",
+    "https://events.vtools.ieee.org/m/597450",
+    "https://events.vtools.ieee.org/m/597544",
     "https://events.vtools.ieee.org/m/597935",
     "https://events.vtools.ieee.org/m/598412"
-  ]
+  ],
+  "pending_event_ids": []
 }
