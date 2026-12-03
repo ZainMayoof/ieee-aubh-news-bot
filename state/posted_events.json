@@ -19,13 +19,12 @@
     "https://events.vtools.ieee.org/m/597450",
     "https://events.vtools.ieee.org/m/597544",
     "https://events.vtools.ieee.org/m/597935",
-    "https://events.vtools.ieee.org/m/598412"
-  ],
-  "pending_event_ids": [
+    "https://events.vtools.ieee.org/m/598412",
     "https://events.vtools.ieee.org/m/598685",
     "https://events.vtools.ieee.org/m/598847",
     "https://events.vtools.ieee.org/m/598982",
     "https://events.vtools.ieee.org/m/599045",
     "https://events.vtools.ieee.org/m/599242"
-  ]
+  ],
+  "pending_event_ids": []
 }
