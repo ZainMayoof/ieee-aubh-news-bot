@@ -31,5 +31,11 @@
     "https://events.vtools.ieee.org/m/600267",
     "https://events.vtools.ieee.org/m/600422"
   ],
-  "pending_event_ids": []
+  "pending_event_ids": [
+    "https://events.vtools.ieee.org/m/600634",
+    "https://events.vtools.ieee.org/m/600669",
+    "https://events.vtools.ieee.org/m/600998",
+    "https://events.vtools.ieee.org/m/601022",
+    "https://events.vtools.ieee.org/m/601245"
+  ]
 }
