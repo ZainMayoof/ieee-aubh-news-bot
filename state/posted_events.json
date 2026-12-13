@@ -32,15 +32,14 @@
     "https://events.vtools.ieee.org/m/600422",
     "https://events.vtools.ieee.org/m/600634",
     "https://events.vtools.ieee.org/m/600669",
+    "https://events.vtools.ieee.org/m/600856",
     "https://events.vtools.ieee.org/m/600998",
     "https://events.vtools.ieee.org/m/601022",
-    "https://events.vtools.ieee.org/m/601245"
-  ],
-  "pending_event_ids": [
-    "https://events.vtools.ieee.org/m/600856",
     "https://events.vtools.ieee.org/m/601118",
+    "https://events.vtools.ieee.org/m/601245",
     "https://events.vtools.ieee.org/m/601580",
     "https://events.vtools.ieee.org/m/601842",
     "https://events.vtools.ieee.org/m/602253"
-  ]
+  ],
+  "pending_event_ids": []
 }
